@@ -1,0 +1,11 @@
+<RCC version="1.0">
+  <qresource prefix="/">
+    <file>sprites/cat_idle.png</file>
+    <file>sprites/cat_walk.png</file>
+    <file>sprites/cat_sleep.png</file>
+    <file>sprites/cat_hungry.png</file>
+    <file>sprites/cat_happy.png</file>
+    <file>sprites/cat_react.png</file>
+    <file>sprites/cat_dragged.png</file>
+  </qresource>
+</RCC>
